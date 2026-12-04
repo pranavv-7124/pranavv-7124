@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/ADD_FRIEND-LinkedIn-FF4A57?style=for-the-badge&labelColor=0b0f16)](https://www.linkedin.com/in/pranavkalbhor-7124-)
 [![Email](https://img.shields.io/badge/SEND_INVITE-Gmail-FFB800?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f16)](mailto:pranavkalbhor07@gmail.com)
+[![Portfolio](https://img.shields.io/badge/ENTER-Live_Portfolio-2EE6C5?style=for-the-badge&labelColor=0b0f16)](https://pranavv-7124.github.io/pranav-portfolio/)
 
 </div>
 
@@ -101,7 +102,7 @@ An interactive learning platform that makes education engaging through gamificat
 
 </details>
 
-<a href="https://github.com/pranavv-7124/pranav-portfolio"><img src="./assets/op5.svg" width="100%" alt="Portfolio website" /></a>
+<a href="https://pranavv-7124.github.io/pranav-portfolio/"><img src="./assets/op5.svg" width="100%" alt="Portfolio website" /></a>
 
 <details>
 <summary><b>▶ Mission briefing: Portfolio</b></summary>
@@ -109,7 +110,7 @@ An interactive learning platform that makes education engaging through gamificat
 
 My portfolio site: featured builds, experience, education and résumé, in HTML, CSS and JavaScript.
 
-[**Open repository →**](https://github.com/pranavv-7124/pranav-portfolio)
+[**Visit live site →**](https://pranavv-7124.github.io/pranav-portfolio/) · [View code](https://github.com/pranavv-7124/pranav-portfolio)
 
 </details>
 

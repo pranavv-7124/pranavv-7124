@@ -238,7 +238,7 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 
 <img src="./assets/trophies.svg" width="100%" alt="National Hackathon Winner. Coursera certifications in Machine Learning and Advanced Java." />
 
-<img src="./assets/achievements.svg" width="100%" alt="Achievements: five unlocked, three locked goals: 100 LeetCode problems, an open source pull request and a placement offer." />
+<img src="./assets/achievements.svg" width="100%" alt="Achievements: five unlocked, three locked goals: 100 LeetCode problems, another hackathon win and a placement offer." />
 
 <br/><br/>
 

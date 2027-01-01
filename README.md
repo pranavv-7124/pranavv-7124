@@ -280,7 +280,7 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 
 <img src="./assets/h-player.svg" width="100%" alt="Player card: find me in-game" />
 
-<img src="./assets/playercard.svg" width="100%" alt="Riot ID Goblin7124 #Goat. Valorant competitive, BGMI and football." />
+<img src="./assets/playercard.svg" width="100%" alt="Riot ID Goblin7124 #Goat. Valorant peak rank Gold 3, mains Clove, Raze and Sage. Also BGMI and football." />
 
 <br/>
 

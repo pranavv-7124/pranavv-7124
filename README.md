@@ -24,7 +24,7 @@
 
 <div align="center">
 
-[![Tools](https://skillicons.dev/icons?i=py,java,js,ts,react,flask,fastapi,firebase,supabase,mysql,sklearn,threejs,git,github&theme=dark&perline=7)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=java,py,js,ts,react,flask,fastapi,firebase,supabase,mysql,sklearn,threejs,git,github&theme=dark&perline=7)](https://skillicons.dev)
 
 `NLP` `Sentiment Analysis` `Generative AI` `EDA` `Pandas` `NumPy` `Matplotlib` `REST APIs`
 

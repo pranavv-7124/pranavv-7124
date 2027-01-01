@@ -20,7 +20,7 @@
 
 <img src="./assets/h-loadout.svg" width="100%" alt="Loadout" />
 
-<img src="./assets/loadout.svg" width="100%" alt="Python, Java, JavaScript, SQL, AI and ML" />
+<img src="./assets/loadout.svg" width="100%" alt="Java, Python, JavaScript, SQL, AI and ML" />
 
 <div align="center">
 
@@ -252,7 +252,7 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 <summary><b>▶ "What can I ask you about?"</b></summary>
 <br/>
 
-> **Python, Java, JavaScript, SQL and Machine Learning.**
+> **Java, Python, JavaScript, SQL and Machine Learning.**
 
 </details>
 

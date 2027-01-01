@@ -24,7 +24,7 @@
 
 <div align="center">
 
-[![Tools](https://skillicons.dev/icons?i=py,java,js,ts,react,flask,fastapi,firebase,supabase,mysql,sklearn,threejs,git,github&theme=dark&perline=7)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=py,java,js,ts,react,flask,fastapi,nestjs,firebase,supabase,mysql,postgres,sklearn,tailwind,docker,git,github&theme=dark&perline=9)](https://skillicons.dev)
 
 `NLP` `Sentiment Analysis` `Generative AI` `EDA` `Pandas` `NumPy` `Matplotlib` `REST APIs`
 
@@ -52,22 +52,23 @@ An AI-driven platform that helps patients make informed decisions about medical 
 
 </details>
 
-<a href="https://github.com/pranavv-7124/BridgeTwin-AI"><img src="./assets/op2.svg" width="100%" alt="BridgeTwin AI: digital twin for bridge health" /></a>
+<a href="https://github.com/pranavv-7124/WorkTrace"><img src="./assets/op2.svg" width="100%" alt="WorkTrace: turning meetings into accountable work" /></a>
 
 <details>
-<summary><b>▶ Mission briefing: BridgeTwin AI</b></summary>
+<summary><b>▶ Mission briefing: WorkTrace</b></summary>
 <br/>
 
-A simulation-driven digital twin prototype linking bridge condition to an interactive 3D model.
+Turns meeting transcripts into commitments someone is accountable for. Every suggestion quotes the sentence it came from and waits for a person to confirm it.
 
-- Interactive 3D bridge with inspectable components
-- Deterioration forecasts and a what-if simulation lab
-- Budget-aware maintenance planner using exact MILP optimization
-- ML models trained and compared on synthetic data
+- Three role-based portals (admin, manager, employee), with access scoped on the server
+- Evidence-first extraction of commitments, decisions, deadlines and blockers, plus a keyboard-driven review queue
+- An assistant that answers questions about your work in plain language, including Hindi and Hinglish
+- Dependency graph, risk labels from readable rules, and live updates
+- Local AI on Ollama with a rule-based fallback; 372 automated tests run on every push
 
-<img src="https://raw.githubusercontent.com/pranavv-7124/BridgeTwin-AI/main/docs/images/BridgeTwin-preview.jpg" width="100%" alt="BridgeTwin AI interface" />
+<img src="https://raw.githubusercontent.com/pranavv-7124/WorkTrace/main/docs/screenshots/admin-dashboard.png" width="100%" alt="WorkTrace admin dashboard" />
 
-[**Open repository →**](https://github.com/pranavv-7124/BridgeTwin-AI)
+[**Try the live demo →**](https://work-trace-pied.vercel.app) · [View code](https://github.com/pranavv-7124/WorkTrace)
 
 </details>
 
@@ -88,17 +89,24 @@ AI-based farmer query support and advisory system.
 
 </details>
 
-<img src="./assets/op4.svg" width="100%" alt="SkillQuest: gamified learning platform" />
+<a href="https://github.com/pranavv-7124/academia360"><img src="./assets/op4.svg" width="100%" alt="Academia 360: every assignment leaves a trail" /></a>
 
 <details>
-<summary><b>▶ Mission briefing: SkillQuest</b></summary>
+<summary><b>▶ Mission briefing: Academia 360</b></summary>
 <br/>
 
-An interactive learning platform that makes education engaging through gamification.
+An assignment platform where every piece of work leaves a provable trail. Built with Tejas Gavhane and Om Akolkar.
 
-- Quizzes and learning progress tracking
-- Achievement-based features
-- Secure authentication with database-backed progress
+- Verified accounts: college ID card plus a live face check
+- Signed submission receipts with the file's fingerprint and server time
+- FairDeadline: late penalties worked out by rule, with the arithmetic shown
+- GradeSense: AI-assisted rubric marking with evidence quotes; teachers review every draft before release
+- A hash-chained trust ledger that exposes quiet edits to grades
+- 109 automated tests
+
+<img src="https://raw.githubusercontent.com/pranavv-7124/academia360/main/docs/screenshots/landing.png" width="100%" alt="Academia 360 landing page" />
+
+[**View repository →**](https://github.com/pranavv-7124/academia360)
 
 </details>
 

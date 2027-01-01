@@ -278,7 +278,7 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 
 <br/>
 
-<img src="./assets/h-stats.svg" width="100%" alt="Combat report: live stats" />
+<img src="./assets/h-stats.svg?v=2" width="100%" alt="Combat report: live stats" />
 
 <div align="center">
 
@@ -293,7 +293,7 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 
 <br/>
 
-<img src="./assets/h-arena.svg" width="100%" alt="Kill feed: contribution graph" />
+<img src="./assets/h-arena.svg?v=2" width="100%" alt="Kill feed: contribution graph" />
 
 <img src="https://raw.githubusercontent.com/pranavv-7124/pranavv-7124/output/snake.svg" width="100%" alt="Snake animation over my GitHub contribution graph" />
 

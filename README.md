@@ -52,44 +52,23 @@ An AI-driven platform that helps patients make informed decisions about medical 
 
 </details>
 
-<a href="https://github.com/pranavv-7124/WorkTrace"><img src="./assets/op2.svg" width="100%" alt="WorkTrace: turning meetings into accountable work" /></a>
+<img src="./assets/op2.svg" width="100%" alt="Command Post: department records, verified" />
 
 <details>
-<summary><b>▶ Mission briefing: WorkTrace</b></summary>
+<summary><b>▶ Mission briefing: Command Post</b></summary>
 <br/>
 
-Turns meeting transcripts into commitments someone is accountable for. Every suggestion quotes the sentence it came from and waits for a person to confirm it.
+Built for a college department: every record is entered once, a coordinator checks the proof, and the dashboards, student records, Excel sheets and annual report all update from that one entry. Private client build, so the code isn't public.
 
-- Three role-based portals (admin, manager, employee), with access scoped on the server
-- Evidence-first extraction of commitments, decisions, deadlines and blockers, plus a keyboard-driven review queue
-- An assistant that answers questions about your work in plain language, including Hindi and Hinglish
-- Dependency graph, risk labels from readable rules, and live updates
-- Local AI on Ollama with a rule-based fallback; 372 automated tests run on every push
-
-<img src="https://raw.githubusercontent.com/pranavv-7124/WorkTrace/main/docs/screenshots/admin-dashboard.png" width="100%" alt="WorkTrace admin dashboard" />
-
-[**Try the live demo →**](https://work-trace-pied.vercel.app) · [View code](https://github.com/pranavv-7124/WorkTrace)
+- Role-based views for the HOD, class teachers, subject teachers, coordinators, faculty and students
+- Verification queue with the proof beside the details; verified work shows as solid bars, unverified as striped
+- A form builder with deadlines and Google Forms import, plus Excel records sorted by category and year
+- Student phone app that installs from the browser and keeps answers when the signal drops
+- Argon2id passwords, required two-step sign-in, activity log and rate limits
 
 </details>
 
-<a href="https://github.com/pranavv-7124/KrishiVaani"><img src="./assets/op3.svg" width="100%" alt="KrishiVaani: multilingual farmer advisory" /></a>
-
-<details>
-<summary><b>▶ Mission briefing: KrishiVaani</b></summary>
-<br/>
-
-AI-based farmer query support and advisory system.
-
-- Ask farming questions by text, voice or image, in regional languages
-- AI-based crop disease detection
-- Weather-based recommendations
-- Government schemes and agriculture officer contact
-
-[**Open repository →**](https://github.com/pranavv-7124/KrishiVaani)
-
-</details>
-
-<a href="https://github.com/pranavv-7124/academia360"><img src="./assets/op4.svg" width="100%" alt="Academia 360: every assignment leaves a trail" /></a>
+<a href="https://github.com/pranavv-7124/academia360"><img src="./assets/op3.svg" width="100%" alt="Academia 360: every assignment leaves a trail" /></a>
 
 <details>
 <summary><b>▶ Mission briefing: Academia 360</b></summary>
@@ -110,7 +89,64 @@ An assignment platform where every piece of work leaves a provable trail. Built 
 
 </details>
 
-<a href="https://pranavv-7124.github.io/pranav-portfolio/"><img src="./assets/op5.svg" width="100%" alt="Portfolio website" /></a>
+<a href="https://github.com/pranavv-7124/lowkey-lost"><img src="./assets/op4.svg" width="100%" alt="Lowkey Lost: five party games in the browser" /></a>
+
+<details>
+<summary><b>▶ Mission briefing: Lowkey Lost</b></summary>
+<br/>
+
+Five party games you play with friends in the browser. Read the clue, hide as a bench, haunt your friends. Somebody is always lost.
+
+- Team Hunt, Trust Nobody, Night Shift, Haunted and Prop Hunt, plus a Game Night mode with one scoreboard
+- Five places to play: college, old fort, night mela, hill station and a galaxy mall
+- Clues are generated fresh for every match, thousands of hunts checked for repeats
+- Up to 8 friends in private rooms with a five-letter code; one TypeScript rules engine runs both the solo game and the server
+- Three.js with custom lighting that runs on integrated graphics
+
+<img src="https://raw.githubusercontent.com/pranavv-7124/lowkey-lost/main/docs/mela.jpg" width="100%" alt="Lowkey Lost: the mela at night" />
+
+[**Play it now →**](https://lowkey-lost.onrender.com) · [View code](https://github.com/pranavv-7124/lowkey-lost)
+
+</details>
+
+<a href="https://github.com/pranavv-7124/DebateArena-AI"><img src="./assets/op5.svg" width="100%" alt="DebateArena AI: AI characters debate any motion" /></a>
+
+<details>
+<summary><b>▶ Mission briefing: DebateArena AI</b></summary>
+<br/>
+
+Two AI characters with very different tempers argue any motion, out loud, with real sources. Three AI judges decide, or you can take a side yourself.
+
+- Twelve characters with their own voices, generated on your own computer
+- Sources pulled from Wikipedia and numbered before anyone speaks; a statistic found in no source is cut
+- Claims that match their source are underlined in green, contradicted ones get a red wave, with a live flow sheet
+- Six formats, and judges who score every debate twice so the speaking order can't sway them
+- Runs on a local Gemma model through Ollama, or Gemini
+
+<img src="https://raw.githubusercontent.com/pranavv-7124/DebateArena-AI/main/docs/screenshots/verdict.png" width="100%" alt="DebateArena AI verdict screen" />
+
+[**Watch a debate →**](https://debatearena-ai.vercel.app) · [View code](https://github.com/pranavv-7124/DebateArena-AI)
+
+</details>
+
+<a href="https://github.com/pranavv-7124/KrishiVaani"><img src="./assets/op6.svg" width="100%" alt="KrishiVaani: multilingual farmer advisory" /></a>
+
+<details>
+<summary><b>▶ Mission briefing: KrishiVaani</b></summary>
+<br/>
+
+AI-based farmer query support and advisory system.
+
+- Ask farming questions by text, voice or image, in regional languages
+- AI-based crop disease detection
+- Weather-based recommendations
+- Government schemes and agriculture officer contact
+
+[**Open repository →**](https://github.com/pranavv-7124/KrishiVaani)
+
+</details>
+
+<a href="https://pranavv-7124.github.io/pranav-portfolio/"><img src="./assets/op7.svg" width="100%" alt="Portfolio website" /></a>
 
 <details>
 <summary><b>▶ Mission briefing: Portfolio</b></summary>
@@ -122,7 +158,7 @@ My portfolio site: featured builds, experience, education and résumé, in HTML,
 
 </details>
 
-<a href="https://github.com/pranavv-7124/gta-vi-radio"><img src="./assets/op6.svg" width="100%" alt="GTA VI Radio: unofficial fan site" /></a>
+<a href="https://github.com/pranavv-7124/gta-vi-radio"><img src="./assets/op8.svg" width="100%" alt="GTA VI Radio: unofficial fan site" /></a>
 
 <details>
 <summary><b>▶ Mission briefing: GTA VI Radio</b></summary>
@@ -135,6 +171,50 @@ An unofficial fan-made site with an entry screen, looping soundtrack, menu sound
 </details>
 
 <br/>
+
+<img src="./assets/h-train.svg" width="100%" alt="Training grounds: DSA daily grind" />
+
+Working through Striver's SDE sheet on LeetCode. Every accepted solution is synced to GitHub automatically, so the grind shows up in the repo and on the contribution graph.
+
+<div align="center">
+
+[![DSA Journey](https://img.shields.io/badge/OPEN-DSA_Journey-FFB800?style=for-the-badge&labelColor=0b0f16)](https://github.com/pranavv-7124/DSA-Journey)
+
+</div>
+
+<br/>
+
+<img src="./assets/h-side.svg" width="100%" alt="Side quests: experiments" />
+
+<details>
+<summary><b>▶ Game24: chain-of-thought vs tree-of-thought</b></summary>
+<br/>
+
+A small reasoning experiment on the Game of 24. One approach follows a single line of thought, the other explores branches and backtracks. Both run on Qwen2.5 3B locally through Ollama.
+
+[**Open repository →**](https://github.com/pranavv-7124/Game24-CoT-vs-ToT)
+
+</details>
+
+<details>
+<summary><b>▶ CropDisease AI V2: tomato leaf diagnosis</b></summary>
+<br/>
+
+Compares a classical SVM with a MobileNetV2 network on PlantVillage tomato leaves (early blight, late blight, healthy). On 673 test images MobileNetV2 scores 96.1% and the SVM 94.8%. Comes with a FastAPI backend and a React front end.
+
+[**Open repository →**](https://github.com/pranavv-7124/CropDisease-AI-V2)
+
+</details>
+
+<details>
+<summary><b>▶ GradeWise AI: answer sheet evaluator</b></summary>
+<br/>
+
+An LLM-based assistant that compares descriptive answers with model answers and gives a provisional mark with a rubric breakdown and missing concepts. Every grade is a recommendation for the teacher to review.
+
+[**Open repository →**](https://github.com/pranavv-7124/llm-ps24-24)
+
+</details>
 
 <img src="./assets/h-career.svg" width="100%" alt="Match history: experience and education" />
 

@@ -10,6 +10,8 @@
 
 </div>
 
+<img src="./assets/nowplaying.svg" width="100%" alt="Now playing: grinding the Striver SDE sheet, building AI products, queued for Valorant ranked" />
+
 <br/>
 
 <img src="./assets/h-abilities.svg" width="100%" alt="Ability kit" />
@@ -276,12 +278,20 @@ An LLM-based assistant that compares descriptive answers with model answers and 
 
 <br/>
 
-<img src="./assets/h-stats.svg" width="100%" alt="Combat report: GitHub stats" />
+<img src="./assets/h-player.svg" width="100%" alt="Player card: find me in-game" />
+
+<img src="./assets/playercard.svg" width="100%" alt="Riot ID Goblin7124 #Goat. Valorant competitive, BGMI and football." />
+
+<br/>
+
+<img src="./assets/h-stats.svg" width="100%" alt="Combat report: live stats" />
 
 <div align="center">
 
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=pranavv-7124&show_icons=true&hide_border=true&bg_color=0b0f16&title_color=FFB800&icon_color=FF4A57&text_color=F4F1EA" alt="GitHub stats" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=pranavv-7124&layout=compact&hide_border=true&bg_color=0b0f16&title_color=FFB800&icon_color=FF4A57&text_color=F4F1EA" alt="Top languages" />
+
+<a href="https://leetcode.com/u/pranav__7124/"><img height="165" src="https://leetcard.jacoder.me/api?username=pranav__7124&theme=dark&border=0&radius=8&site=us&ext=activity" alt="LeetCode stats for pranav__7124" /></a>
 
 <img src="https://streak-stats.demolab.com/?user=pranavv-7124&hide_border=true&background=0b0f16&ring=FF4A57&fire=FFB800&currStreakLabel=FFB800&currStreakNum=F4F1EA&sideNums=F4F1EA&sideLabels=F4F1EA&dates=8B97A8&stroke=263044" alt="Contribution streak" />
 
